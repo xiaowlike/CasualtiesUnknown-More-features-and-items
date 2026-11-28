@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "owner": "a",
+  "category": "tool",
+  "sprite": {
+    "pixelsPerUnit": 30.0,
+    "scale": 1.5,
+    "inventoryIconScale": 0.6666667
+  },
+  "tags": [
+    "belttool",
+    "cangetwet"
+  ],
+  "use": {
+    "onSelf": false,
+    "onLimb": false
+  },
+  "behavior": {
+    "type": "custom",
+    "component": "UCContentPack.Behaviors.BoomerangItem"
+  },
+  "loot": { "spawnFrequency": 1 },
+  "id": "uca_boomerang_copper",
+  "name": {
+    "zh-CN": "铜质回旋镖",
+    "en": "Copper Boomerang"
+  },
+  "desc": {
+    "zh-CN": "自从开始训练枪械之后，他们就没让你再碰过这玩意了。",
+    "en": "Ever since the firearms training started, they never let you touch one of these again."
+  },
+  "icon": "textures/uca_boomerang_copper.png",
+  "weight": 1.2,
+  "value": 18,
+  "recognition": 5,
+  "condition": {
+    "destroyAtZero": true,
+    "decayMinutes": 450,
+    "scaleWeightWithCondition": false,
+    "combineable": false
+  },
+  "recipe": {
+    "category": "Tools",
+    "int": 11,
+    "resultAmount": 1,
+    "resultCondition": 1.0,
+    "ingredients": [
+      {
+        "id": "processedcopper",
+        "minCondition": 0.0,
+        "destroy": true
+      },
+      {
+        "id": "rope",
+        "minCondition": 0.0,
+        "destroy": true
+      },
+      {
+        "id": "rope",
+        "minCondition": 0.0,
+        "destroy": true
+      },
+      {
+        "id": "scrappanel",
+        "minCondition": 0.0,
+        "destroy": true
+      },
+      {
+        "id": "scrappanel",
+        "minCondition": 0.0,
+        "destroy": true
+      },
+      {
+        "quality": "cutting",
+        "minCondition": 0.0,
+        "destroy": false
+      },
+      {
+        "quality": "hammering",
+        "minCondition": 0.0,
+        "destroy": false
+      },
+      {
+        "id": "biochem",
+        "isLiquid": true,
+        "minCondition": 25,
+        "destroy": true
+      }
+    ]
+  }
+}

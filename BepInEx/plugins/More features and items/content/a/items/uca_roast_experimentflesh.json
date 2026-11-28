@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "uca_roast_experimentflesh",
+  "owner": "a",
+  "name": {
+    "zh-CN": "烤黄色肉块",
+    "en": "Roasted Yellow Flesh"
+  },
+  "desc": {
+    "zh-CN": "你还是不敢相信刚才自己做了什么。\n<color=#72d572>┃食用效果：\n┃饥饿 +14 | 心情 -5 | 体重 +0.38kg</color>\n<color=#ff3a26>┃患病 +12</color>\n<color=#ffa726>┃腐败：0.56%/分钟",
+    "en": "You still can't believe what you just did.\n<color=#72d572>| Hunger +14 | Mood -5 | Weight +0.38kg</color>\n<color=#ff3a26>| Sickness +12</color>\n<color=#ffa726>| Decay: 0.56%/min"
+  },
+  "category": "food",
+  "icon": "textures/uca_roast_experimentflesh.png",
+  "sprite": {
+    "pixelsPerUnit": 8,
+    "scale": 1.0
+  },
+  "weight": 0.9,
+  "value": 6,
+  "slotRotation": 0,
+  "tags": [
+    "cangetwet",
+    "meat"
+  ],
+  "recognition": 0,
+  "condition": {
+    "destroyAtZero": true,
+    "decayMinutes": 180,
+    "scaleWeightWithCondition": true,
+    "combineable": false
+  },
+  "use": {
+    "onSelf": true,
+    "onLimb": false,
+    "withLMB": false,
+    "autoAttack": false
+  },
+  "behavior": {
+    "type": "food",
+    "food": {
+      "hunger": 14,
+      "weightGain": 0.38,
+      "foodType": 0,
+      "happiness": -5,
+      "sickness": 12,
+      "conditionPerUse": 1.0,
+      "sound": "eatFlesh",
+      "reaction": "bad",
+      "reactionByChar": [
+        "bad",
+        "bad",
+        "good"
+      ]
+    }
+  },
+  "loot": { "spawnFrequency": 1 }
+}

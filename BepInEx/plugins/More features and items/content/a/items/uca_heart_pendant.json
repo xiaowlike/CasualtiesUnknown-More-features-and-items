@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "uca_heart_pendant",
+  "owner": "a",
+  "name": {
+    "zh-CN": "心形吊坠",
+    "en": "Heart Pendant"
+  },
+  "desc": {
+    "zh-CN": "\"Best Friends Forever\"\n<color=#72d572>┃胸部伤害 -15%</color>\n<color=#91a7ff>┃护甲：0.17\n┃韧性：+2（脱下失效）</color>",
+    "en": "\"Best Friends Forever\"\n<color=#72d572>| Chest damage -15%</color>\n<color=#91a7ff>| Armor: 0.17\n| Resilience: +2 (while worn)</color>"
+  },
+  "category": "custom",
+  "icon": "textures/uca_heart_pendant.png",
+  "sprite": {
+    "pixelsPerUnit": 8,
+    "scale": 1.0
+  },
+  "weight": 0.5,
+  "value": 13,
+  "slotRotation": 0,
+  "tags": [],
+  "recognition": 0,
+  "condition": {
+    "destroyAtZero": true,
+    "decayMinutes": 0,
+    "scaleWeightWithCondition": false,
+    "combineable": false
+  },
+  "use": {
+    "onSelf": false,
+    "onLimb": false,
+    "withLMB": false,
+    "autoAttack": false
+  },
+  "wearable": {
+    "limb": "UpTorso",
+    "slot": "neck",
+    "armor": 0.17,
+    "isolation": 0.0,
+    "hitDurabilityMult": 1.0,
+    "visualOffset": 40,
+    "canBeHeld": true
+  },
+  "behavior": {
+    "type": "custom",
+    "component": "UCContentPack.Behaviors.HeartPendantItem"
+  },
+  "loot": {
+    "spawnFrequency": 0,
+    "directChances": {
+      "containercrate": 0.002,
+      "foodbox": 0.002,
+      "medcrate": 0.002,
+      "dropcapsule": 0.002,
+      "lifepodchest": 0.002,
+      "corpse_nearby": 0.002,
+      "thornbackelder": 0.05
+    }
+  },
+  "wornSprite": "textures/uca_heart_pendant_worn.png",
+  "wornPixelsPerUnit": 8.0,
+  "wornOffsetX": 0.06,
+  "wornOffsetY": 0.06
+}

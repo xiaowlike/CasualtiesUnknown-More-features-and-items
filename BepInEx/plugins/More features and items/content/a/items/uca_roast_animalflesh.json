@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "uca_roast_animalflesh",
+  "owner": "a",
+  "name": {
+    "zh-CN": "烤动物肉块",
+    "en": "Roasted Animal Flesh"
+  },
+  "desc": {
+    "zh-CN": "架在火上烤透的动物肉，油脂滴进火里滋滋作响。比生啃像样多了。\n<color=#72d572>┃食用效果：\n┃饥饿 +10 | 心情 -0.5 | 体重 +0.22kg</color>\n<color=#ff3a26>┃患病 +3</color>\n<color=#ffa726>┃腐败：0.56%/分钟",
+    "en": "Animal flesh cooked through over a fire, fat dripping and hissing. Far better than eating it raw.\n<color=#72d572>| Hunger +10 | Mood -0.5 | Weight +0.22kg</color>\n<color=#ff3a26>| Sickness +3</color>\n<color=#ffa726>| Decay: 0.56%/min"
+  },
+  "category": "food",
+  "icon": "textures/uca_roast_animalflesh.png",
+  "sprite": {
+    "pixelsPerUnit": 8,
+    "scale": 1.0
+  },
+  "weight": 0.6,
+  "value": 6,
+  "slotRotation": 0,
+  "tags": [
+    "cangetwet",
+    "meat"
+  ],
+  "recognition": 0,
+  "condition": {
+    "destroyAtZero": true,
+    "decayMinutes": 180,
+    "scaleWeightWithCondition": true,
+    "combineable": false
+  },
+  "use": {
+    "onSelf": true,
+    "onLimb": false,
+    "withLMB": false,
+    "autoAttack": false
+  },
+  "behavior": {
+    "type": "food",
+    "food": {
+      "hunger": 10,
+      "weightGain": 0.22,
+      "foodType": 0,
+      "happiness": -0.5,
+      "sickness": 3,
+      "conditionPerUse": 1.0,
+      "sound": "eatFlesh",
+      "reaction": "good",
+      "reactionByChar": [
+        "good",
+        "mediocre",
+        "good"
+      ]
+    }
+  },
+  "loot": { "spawnFrequency": 1 }
+}

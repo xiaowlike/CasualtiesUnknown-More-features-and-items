@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "ucb_waistbag",
+  "owner": "b",
+  "name": {
+    "zh-CN": "保鲜腰包",
+    "en": "Fresh-keeping Waist Pouch"
+  },
+  "desc": {
+    "zh-CN": "挂在腰上的保鲜袋，有自己单独的栏位，不占皮带。袋内食物腐坏得比外面慢得多，取出后立刻恢复正常。",
+    "en": "A preserver pouch worn on the waist, with its own dedicated slot. Food inside spoils much slower; it returns to normal speed the moment you take it out."
+  },
+  "category": "container",
+  "icon": "textures/ucb_waistbag.png",
+  "wornSprite": "textures/ucb_waistbag_worn.png",
+  "sprite": {
+    "pixelsPerUnit": 20,
+    "scale": 1.55,
+    "inventoryIconScale": 1.25
+  },
+  "weight": 0.3,
+  "value": 20,
+  "slotRotation": 0,
+  "tags": [],
+  "recognition": 7,
+  "condition": {
+    "destroyAtZero": true,
+    "decayMinutes": 600,
+    "decayInfo": 7,
+    "scaleWeightWithCondition": false,
+    "combineable": false
+  },
+  "use": {
+    "onSelf": false,
+    "onLimb": false,
+    "withLMB": false,
+    "autoAttack": false,
+    "onlyHoldInHands": false
+  },
+  "wearable": {
+    "limb": "DownTorso",
+    "slot": "waistbag",
+    "armor": 0.0,
+    "isolation": 0.02,
+    "hitDurabilityMult": 1.0,
+    "visualOffset": 3,
+    "wornOffsetX": -0.18,
+    "wornOffsetY": -0.1,
+    "canBeHeld": true
+  },
+  "behavior": {
+    "type": "container",
+    "container": {
+      "capacity": 5.0,
+      "maxWeightPerItem": 2.0,
+      "encumbranceReduction": 0.25,
+      "itemsVisible": false,
+      "tagRestriction": []
+    }
+  },
+  "loot": { "spawnFrequency": 1 },
+  "recipe": {
+    "category": "Utilities",
+    "int": 10,
+    "resultAmount": 1,
+    "resultCondition": 1.0,
+    "ingredients": [
+      {
+        "quality": "heatsource",
+        "minCondition": 0,
+        "destroy": false
+      },
+      {
+        "id": "plasticchunk",
+        "minCondition": 0,
+        "destroy": true
+      },
+      {
+        "id": "string",
+        "minCondition": 0,
+        "destroy": true
+      },
+      {
+        "id": "string",
+        "minCondition": 0,
+        "destroy": true
+      },
+      {
+        "id": "canvas",
+        "minCondition": 0,
+        "destroy": true
+      },
+      {
+        "id": "ucb_foodbag",
+        "minCondition": 0,
+        "destroy": true
+      }
+    ]
+  }
+}

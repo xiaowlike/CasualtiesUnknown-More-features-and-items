@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ucb_tool_tether",
+  "owner": "b",
+  "name": { "zh-CN": "专业工具系绳", "en": "Professional Tool Tether" },
+  "desc": {
+    "zh-CN": "一卷橙黄色和橡木色的专业系绳，装备在独立的工具系绳栏。手里物品脱手时会系住一件，自然长度 5 米，最多可拉伸至 8 米。穿戴并移动时消耗耐久。",
+    "en": "An orange and oak-colored tether with its own equipment slot. It tethers one item released from your hands, with a resting length of 5 m and a maximum stretch of 8 m. It wears out while equipped and moving."
+  },
+  "category": "utility",
+  "icon": "textures/ucb_tool_tether.png",
+  "wornSprite": "textures/ucb_tool_tether.png",
+  "wornPixelsPerUnit": 44,
+  "sprite": { "pixelsPerUnit": 24, "scale": 1, "inventoryIconScale": 1 },
+  "weight": 0.3,
+  "value": 15,
+  "recognition": 6,
+  "condition": { "destroyAtZero": true, "decayMinutes": 600, "decayInfo": 6, "combineable": false },
+  "wearable": {
+    "limb": "DownTorso", "slot": "tooltether", "visualOffset": 3,
+    "wornOffsetX": -0.16, "wornOffsetY": -0.10, "canBeHeld": true
+  },
+  "behavior": { "type": "custom", "component": "UCContentPack.Behaviors.ToolTether" },
+  "loot": { "spawnFrequency": 1 }
+}

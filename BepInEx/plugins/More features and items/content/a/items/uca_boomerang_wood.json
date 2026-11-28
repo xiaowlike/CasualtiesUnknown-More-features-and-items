@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "owner": "a",
+  "category": "tool",
+  "sprite": {
+    "pixelsPerUnit": 30.0,
+    "scale": 1.5,
+    "inventoryIconScale": 0.6666667
+  },
+  "tags": [
+    "belttool",
+    "cangetwet"
+  ],
+  "use": {
+    "onSelf": false,
+    "onLimb": false
+  },
+  "behavior": {
+    "type": "custom",
+    "component": "UCContentPack.Behaviors.BoomerangItem"
+  },
+  "loot": { "spawnFrequency": 1 },
+  "id": "uca_boomerang_wood",
+  "name": {
+    "zh-CN": "木质回旋镖",
+    "en": "Wooden Boomerang"
+  },
+  "desc": {
+    "zh-CN": "自从开始训练枪械之后，他们就没让你再碰过这玩意了。",
+    "en": "Ever since the firearms training started, they never let you touch one of these again."
+  },
+  "icon": "textures/uca_boomerang_wood.png",
+  "weight": 0.5,
+  "value": 5,
+  "recognition": 2,
+  "condition": {
+    "destroyAtZero": true,
+    "decayMinutes": 120,
+    "scaleWeightWithCondition": false,
+    "combineable": false
+  },
+  "recipe": {
+    "category": "Tools",
+    "int": 4,
+    "resultAmount": 1,
+    "resultCondition": 1.0,
+    "ingredients": [
+      {
+        "id": "stick",
+        "minCondition": 0.0,
+        "destroy": true
+      },
+      {
+        "id": "stick",
+        "minCondition": 0.0,
+        "destroy": true
+      },
+      {
+        "id": "string",
+        "minCondition": 0.0,
+        "destroy": true
+      },
+      {
+        "quality": "cutting",
+        "minCondition": 0.0,
+        "destroy": false
+      },
+      {
+        "id": "biochem",
+        "isLiquid": true,
+        "minCondition": 10,
+        "destroy": true
+      }
+    ]
+  }
+}

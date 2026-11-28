@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "ucb_foodbag",
+  "owner": "b",
+  "name": {
+    "zh-CN": "食物保鲜袋",
+    "en": "Food Preserver Bag"
+  },
+  "desc": {
+    "zh-CN": "只能用来存放食物的袋子。袋内食物腐坏得比外面慢得多，取出后立刻恢复正常。",
+    "en": "A bag for food only. Food inside spoils much slower; it returns to normal speed the moment you take it out."
+  },
+  "category": "container",
+  "icon": "textures/ucb_foodbag.png",
+  "sprite": {
+    "pixelsPerUnit": 20,
+    "scale": 1.0,
+    "inventoryIconScale": 1.25
+  },
+  "weight": 0.1,
+  "value": 15,
+  "slotRotation": 0,
+  "tags": [],
+  "recognition": 4,
+  "condition": {
+    "destroyAtZero": true,
+    "decayMinutes": 180,
+    "decayInfo": 5,
+    "scaleWeightWithCondition": false,
+    "combineable": false
+  },
+  "use": {
+    "onSelf": false,
+    "onLimb": false,
+    "withLMB": false,
+    "autoAttack": false,
+    "onlyHoldInHands": false
+  },
+  "behavior": {
+    "type": "container",
+    "container": {
+      "capacity": 3.5,
+      "maxWeightPerItem": 2.0,
+      "encumbranceReduction": 0.25,
+      "itemsVisible": false,
+      "tagRestriction": []
+    }
+  },
+  "loot": { "spawnFrequency": 1 }
+}

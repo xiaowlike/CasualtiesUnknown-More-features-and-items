@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "ucb_insect_spray",
+  "owner": "b",
+  "name": { "zh-CN": "灭虫喷雾", "en": "Insect Spray" },
+  "desc": {
+    "zh-CN": "一只 200 mL 喷瓶。主手持瓶，左键朝光标喷出最多 2 mL，形成 10–13 团雾，向前缓慢飘散并逐渐扩大。驱虫剂喷雾每接触虫类 0.1 秒造成 10 点伤害，对沙丘也有影响。雾团在 6 秒后完全消散。",
+    "en": "A 200 mL trigger sprayer. Left-click while holding it to spray up to 2 mL toward the cursor in 10–13 puffs that drift forward and expand. Repellent deals 10 damage per 0.1 seconds of contact to cave pests and also affects Dune. The mist disappears after six seconds."
+  },
+  "category": "utility",
+  "icon": "textures/ucb_insect_spray.png",
+  "sprite": { "pixelsPerUnit": 20, "scale": 1, "inventoryIconScale": 1 },
+  "weight": 0.5,
+  "value": 1,
+  "recognition": 6,
+  "condition": { "destroyAtZero": false, "decayMinutes": 0, "scaleWeightWithCondition": false, "combineable": false },
+  "liquid": {
+    "capacity": 200,
+    "autoFill": false,
+    "contents": [ { "id": "ucb_insect_repellent", "amount": 200 } ]
+  },
+  "behavior": { "type": "custom", "component": "UCContentPack.Behaviors.SprayBottle" },
+  "loot": { "spawnFrequency": 1 }
+}

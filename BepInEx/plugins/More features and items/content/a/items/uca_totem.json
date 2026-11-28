@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "uca_totem",
+  "owner": "a",
+  "name": {
+    "zh-CN": "不死图腾?",
+    "en": "Totem of Undying?"
+  },
+  "desc": {
+    "zh-CN": "它大概会阻止你的快速死亡。在因失能而被迫丢下此物品的时候，止血。\n<color=red>不知怎的，闻着一股子血腥味。</color>",
+    "en": "It will probably stop you from dying quickly. When you're forced to drop it because you're incapacitated, it stops the bleeding.\n<color=red>For some reason, it smells of blood.</color>"
+  },
+  "category": "custom",
+  "icon": "textures/uca_totem.png",
+  "sprite": {
+    "pixelsPerUnit": 8,
+    "scale": 1.0
+  },
+  "weight": 0.5,
+  "value": 30,
+  "slotRotation": 0,
+  "tags": [],
+  "recognition": 0,
+  "condition": {
+    "destroyAtZero": true,
+    "decayMinutes": 0,
+    "scaleWeightWithCondition": false,
+    "combineable": false
+  },
+  "use": {
+    "onSelf": false,
+    "onLimb": false,
+    "withLMB": false,
+    "autoAttack": false,
+    "onlyHoldInHands": false
+  },
+  "behavior": {
+    "type": "custom",
+    "component": "UCContentPack.Behaviors.TotemItem"
+  },
+  "loot": {
+    "spawnFrequency": 0,
+    "directChances": {
+      "containercrate": 0.002,
+      "medcrate": 0.002,
+      "dropcapsule": 0.002,
+      "lifepodchest": 0.002,
+      "corpse_nearby": 0.002,
+      "thornbackelder": 0.05
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "ucb_totem_b",
+  "owner": "b",
+
+  "name": {
+    "zh-CN": "不死图腾",
+    "en": "Totem of Undying"
+  },
+  "desc": {
+    "zh-CN": "<color=#FFCC33>不知为何你有一股强烈的对生的渴望从心头涌出，使你死死的抓紧它（永不脱手）。</color>",
+    "en": "<color=#FFCC33>For some reason, a fierce yearning to live wells up in you, and you grip it tight (never letting go).</color>"
+  },
+
+  "category": "custom",
+  "icon": "textures/ucb_totem_b.png",
+  "sprite": {
+    "pixelsPerUnit": 8,
+    "scale": 1.0
+  },
+
+  "weight": 0.5,
+  "value": 60,
+  "slotRotation": 0,
+  "tags": [],
+  "recognition": 0,
+
+  "condition": {
+    "destroyAtZero": true,
+    "decayMinutes": 0,
+    "scaleWeightWithCondition": false,
+    "combineable": false
+  },
+
+  "use": {
+    "onSelf": false,
+    "onLimb": false,
+    "withLMB": false,
+    "autoAttack": false,
+    "onlyHoldInHands": false
+  },
+
+  "behavior": {
+    "type": "custom",
+    "component": "UCContentPack.Behaviors.TotemItemB"
+  },
+
+  "loot": {
+    "spawnFrequency": 0,
+    "directChances": {
+      "containercrate": 0.0005,
+      "foodbox": 0.0005,
+      "medcrate": 0.0005,
+      "dropcapsule": 0.0005,
+      "lifepodchest": 0.0005,
+      "corpse_nearby": 0.0005,
+      "thornbackelder": 0.03
+    }
+  }
+}

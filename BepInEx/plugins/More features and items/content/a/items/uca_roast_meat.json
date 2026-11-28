@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "uca_roast_meat",
+  "owner": "a",
+  "name": {
+    "zh-CN": "烤肉",
+    "en": "Roast Meat"
+  },
+  "desc": {
+    "zh-CN": "把肉架在火上烤熟。烤出来是什么，取决于你放进去的是什么。\n<color=#ffa726>┃需要：任意生肉 + 热源</color>",
+    "en": "Meat cooked over a fire. What you get depends on what you put in.\n<color=#ffa726>| Needs: any raw meat + a heat source</color>"
+  },
+  "category": "food",
+  "icon": "textures/uca_roast_meat.png",
+  "sprite": {
+    "pixelsPerUnit": 16,
+    "scale": 1.0
+  },
+  "weight": 0.8,
+  "value": 5,
+  "slotRotation": 0,
+  "tags": [
+    "cangetwet",
+    "meat"
+  ],
+  "recognition": 0,
+  "condition": {
+    "destroyAtZero": true,
+    "decayMinutes": 90,
+    "scaleWeightWithCondition": true,
+    "combineable": false
+  },
+  "use": {
+    "onSelf": true,
+    "onLimb": false,
+    "withLMB": false,
+    "autoAttack": false
+  },
+  "behavior": {
+    "type": "food",
+    "food": {
+      "hunger": 10,
+      "weightGain": 0.22,
+      "foodType": 0,
+      "happiness": -0.5,
+      "sickness": 3,
+      "conditionPerUse": 1.0,
+      "sound": "eatFlesh",
+      "reaction": "mediocre"
+    }
+  },
+  "loot": {
+    "pools": [],
+    "spawnFrequency": 0
+  },
+  "recipe": {
+    "category": "Food",
+    "int": 3,
+    "resultAmount": 1,
+    "resultCondition": 1.0,
+    "ingredients": [
+      {
+        "quality": "rawmeat",
+        "minCondition": 0.2,
+        "destroy": true
+      },
+      {
+        "quality": "heatsource",
+        "minCondition": 0,
+        "destroy": false
+      }
+    ]
+  }
+}

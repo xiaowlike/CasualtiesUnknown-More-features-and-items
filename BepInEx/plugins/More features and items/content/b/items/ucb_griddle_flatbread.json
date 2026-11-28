@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "ucb_griddle_flatbread",
+  "owner": "b",
+  "name": { "zh-CN": "烙饼", "en": "Griddled Flatbread" },
+  "desc": {
+    "zh-CN": "一块由面团糊糊烤干制成的烙饼，有些地方烤的焦糊，闻起来有一股面香和烤焦的气味，饼面还留有余温，总算是个勉强看得上能吃的了。",
+    "en": "A flatbread cooked dry from dough mush. It is scorched in places and smells of flour and char. It is still warm and finally looks like something worth eating."
+  },
+  "category": "food",
+  "icon": "textures/ucb_griddle_flatbread.png",
+  "sprite": { "pixelsPerUnit": 23 },
+  "weight": 0.3,
+  "value": 6,
+  "recognition": 5,
+  "condition": {
+    "destroyAtZero": true,
+    "decayMinutes": 250,
+    "scaleWeightWithCondition": true
+  },
+  "use": { "onSelf": true },
+  "behavior": {
+    "type": "food",
+    "food": {
+      "foodType": 0,
+      "hunger": 6,
+      "thirst": 2,
+      "weightGain": 0.1,
+      "happiness": 0.5,
+      "warming": 1.5,
+      "conditionPerUse": 0.251,
+      "reaction": "good"
+    }
+  },
+  "loot": { "spawnFrequency": 1 },
+  "recipe": {
+    "category": "Food",
+    "int": 5,
+    "ingredients": [
+      { "id": "ucb_dough_mush", "minCondition": 0.2, "destroy": true },
+      { "quality": "heatsource", "minCondition": 0, "destroy": false }
+    ]
+  }
+}

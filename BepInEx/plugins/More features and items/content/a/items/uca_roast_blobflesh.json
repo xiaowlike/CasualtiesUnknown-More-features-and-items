@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "uca_roast_blobflesh",
+  "owner": "a",
+  "name": {
+    "zh-CN": "烤胶质肉块",
+    "en": "Roasted Blob Flesh"
+  },
+  "desc": {
+    "zh-CN": "在火堆边烤到边缘微焦的胶质肉块，黏滑变成了弹牙。\n<color=#72d572>┃食用效果：\n┃饥饿 +8 | 心情 +0.2 | 体重 +0.3kg</color>\n<color=#ff3a26>┃患病 +2</color>\n<color=#ffa726>┃腐败：0.56%/分钟",
+    "en": "Blob flesh seared at a campfire until the edges char. Chewy instead of slimy.\n<color=#72d572>| Hunger +8 | Mood +0.2 | Weight +0.3kg</color>\n<color=#ff3a26>| Sickness +2</color>\n<color=#ffa726>| Decay: 0.56%/min"
+  },
+  "category": "food",
+  "icon": "textures/uca_roast_blobflesh.png",
+  "sprite": {
+    "pixelsPerUnit": 19.2,
+    "scale": 1.0
+  },
+  "weight": 0.8,
+  "value": 5,
+  "slotRotation": 0,
+  "tags": [
+    "cangetwet",
+    "meat"
+  ],
+  "recognition": 0,
+  "condition": {
+    "destroyAtZero": true,
+    "decayMinutes": 180,
+    "scaleWeightWithCondition": true,
+    "combineable": false
+  },
+  "use": {
+    "onSelf": true,
+    "onLimb": false,
+    "withLMB": false,
+    "autoAttack": false
+  },
+  "behavior": {
+    "type": "food",
+    "food": {
+      "hunger": 8,
+      "weightGain": 0.3,
+      "foodType": 0,
+      "happiness": 0.2,
+      "sickness": 2,
+      "conditionPerUse": 1.0,
+      "sound": "eatFlesh",
+      "reaction": "mediocre",
+      "reactionByChar": [
+        "mediocre",
+        "mediocre",
+        "mediocre"
+      ]
+    }
+  },
+  "loot": { "spawnFrequency": 1 }
+}

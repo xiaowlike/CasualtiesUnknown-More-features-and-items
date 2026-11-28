@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "uca_dumbbell",
+  "owner": "a",
+  "name": {
+    "zh-CN": "哑铃",
+    "en": "Dumbbell"
+  },
+  "desc": {
+    "zh-CN": "你通常不喜欢锻炼，但事到如今....\n<color=orange>你可以单独使用，也可以在深蹲时使用。</color>",
+    "en": "You never cared much for exercise. But things being what they are...\n<color=orange>Can be used on its own, or while doing squats.</color>"
+  },
+  "category": "utility",
+  "icon": "textures/uca_dumbbell.png",
+  "sprite": {
+    "pixelsPerUnit": 12.5,
+    "scale": 1.0
+  },
+  "weight": 5,
+  "value": 15,
+  "slotRotation": 0,
+  "tags": [
+    "material"
+  ],
+  "recognition": 0,
+  "condition": {
+    "destroyAtZero": false,
+    "decayMinutes": 0,
+    "scaleWeightWithCondition": false,
+    "combineable": false
+  },
+  "use": {
+    "onSelf": false,
+    "onLimb": false,
+    "withLMB": false,
+    "autoAttack": false,
+    "onlyHoldInHands": false
+  },
+  "behavior": {
+    "type": "custom",
+    "component": "UCContentPack.Behaviors.DumbbellItem"
+  },
+  "loot": { "spawnFrequency": 1 }
+}

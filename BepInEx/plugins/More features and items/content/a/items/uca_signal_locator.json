@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "uca_signal_locator",
+  "owner": "a",
+
+  "name": {
+    "zh-CN": "信号定位器",
+    "en": "Signal Locator"
+  },
+  "desc": {
+    "zh-CN": "用于定位那些具有生命活动迹象的维生舱。对此你的印象里只有“回收”“低价值”这些零零碎碎的词。",
+    "en": "Used to locate lifepods that still show signs of life. All you can recall about it are scattered words like \"salvage\" and \"low value\"."
+  },
+
+  "category": "utility",
+  "icon": "textures/uca_signal_locator.png",
+  "sprite": {
+    "pixelsPerUnit": 32,
+    "scale": 1.0
+  },
+
+  "weight": 0.2,
+  "value": 12,
+  "slotRotation": 0,
+  "tags": [],
+  "recognition": 8,
+
+  "condition": {
+    "destroyAtZero": false,
+    "decayMinutes": 0,
+    "scaleWeightWithCondition": false,
+    "combineable": false
+  },
+
+  "use": {
+    "onSelf": true,
+    "onLimb": false
+  },
+
+  "battery": {
+    "preset": "Medium",
+    "maxCharge": 100,
+    "batteryType": "mediumbattery",
+    "spawnWithBattery": true,
+    "startCharge": -1
+  },
+
+  "behavior": {
+    "type": "custom",
+    "component": "UCContentPack.Behaviors.SignalLocatorItem"
+  },
+
+  "loot": { "spawnFrequency": 1 }
+}

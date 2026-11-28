@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "owner": "a",
+  "category": "tool",
+  "sprite": {
+    "pixelsPerUnit": 30.0,
+    "scale": 1.5,
+    "inventoryIconScale": 0.6666667
+  },
+  "tags": [
+    "belttool",
+    "cangetwet"
+  ],
+  "use": {
+    "onSelf": false,
+    "onLimb": false
+  },
+  "behavior": {
+    "type": "custom",
+    "component": "UCContentPack.Behaviors.BoomerangItem"
+  },
+  "loot": { "spawnFrequency": 1 },
+  "id": "uca_boomerang_pika",
+  "name": {
+    "zh-CN": "皮卡镖",
+    "en": "Pika Boomerang"
+  },
+  "desc": {
+    "zh-CN": "你感觉它蕴含不属于这个世界的力量。每次折返，它都好像看了你一眼。",
+    "en": "It feels like it holds a power not of this world. Each time it turns back, it seems to glance your way."
+  },
+  "icon": "textures/uca_boomerang_pika.png",
+  "weight": 0.5,
+  "value": 24,
+  "recognition": 8,
+  "condition": {
+    "destroyAtZero": true,
+    "decayMinutes": 0,
+    "scaleWeightWithCondition": false,
+    "combineable": false
+  }
+}

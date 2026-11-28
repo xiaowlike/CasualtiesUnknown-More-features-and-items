@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "id": "uca_gardener_gloves",
+  "owner": "a",
+  "name": {
+    "zh-CN": "园丁手套",
+    "en": "Gardener's Gloves"
+  },
+  "desc": {
+    "zh-CN": "你似乎找到了从发光草里掏出第三个果子的方法",
+    "en": "You seem to have found a way to pull a third fruit out of a glowplant."
+  },
+  "category": "custom",
+  "icon": "textures/uca_gardener_gloves.png",
+  "sprite": {
+    "pixelsPerUnit": 8,
+    "scale": 1.0
+  },
+  "weight": 0.15,
+  "value": 8,
+  "slotRotation": 0,
+  "tags": [],
+  "recognition": 3,
+  "condition": {
+    "destroyAtZero": true,
+    "decayMinutes": 0,
+    "decayInfo": 0,
+    "scaleWeightWithCondition": false,
+    "combineable": false
+  },
+  "use": {
+    "onSelf": false,
+    "onLimb": false,
+    "withLMB": false,
+    "autoAttack": false
+  },
+  "wearable": {
+    "limb": "HandF",
+    "slot": "hands",
+    "armor": 0.0,
+    "isolation": 0.0,
+    "hitDurabilityMult": 0.0,
+    "visualOffset": 4,
+    "canBeHeld": true
+  },
+  "behavior": {
+    "type": "custom",
+    "component": "UCContentPack.Behaviors.GardenerGlovesItem"
+  },
+  "loot": {
+    "spawnFrequency": 0
+  },
+  "recipe": {
+    "category": "Utilities",
+    "int": 7,
+    "resultAmount": 1,
+    "resultCondition": 1.0,
+    "ingredients": [
+      {
+        "quality": "cutting",
+        "minCondition": 0.5,
+        "destroy": false
+      },
+      {
+        "id": "bandage",
+        "minCondition": 0.9,
+        "destroy": true
+      },
+      {
+        "id": "canvas",
+        "minCondition": 0,
+        "destroy": true
+      },
+      {
+        "id": "canvas",
+        "minCondition": 0,
+        "destroy": true
+      },
+      {
+        "id": "rope",
+        "minCondition": 0,
+        "destroy": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "ucb_dough_mush",
+  "owner": "b",
+  "name": { "zh-CN": "面团糊糊", "en": "Dough Mush" },
+  "desc": {
+    "zh-CN": "一团湿漉漉的面团，上面还沾着些许你的毛发，虽然吃起来没有什么味道，但这种情况下你已经不太在乎了，可以作为临时充饥。",
+    "en": "A wet lump of dough with a few of your hairs stuck to it. It barely tastes of anything, but you have stopped caring. It will keep hunger at bay for a while."
+  },
+  "category": "food",
+  "icon": "textures/ucb_dough_mush.png",
+  "sprite": { "pixelsPerUnit": 24 },
+  "weight": 1,
+  "value": 3,
+  "recognition": 1,
+  "condition": {
+    "destroyAtZero": true,
+    "decayMinutes": 15,
+    "scaleWeightWithCondition": true
+  },
+  "use": { "onSelf": true },
+  "behavior": {
+    "type": "food",
+    "food": {
+      "foodType": 0,
+      "hunger": 6,
+      "thirst": 1,
+      "weightGain": 0,
+      "happiness": -0.5,
+      "happinessChance": 0.5,
+      "sickness": 0.5,
+      "sicknessChance": 0.5,
+      "conditionPerUse": 0.52,
+      "reaction": "mediocre"
+    }
+  },
+  "loot": { "pools": [], "spawnFrequency": 0 },
+  "recipe": {
+    "category": "Food",
+    "int": 3,
+    "ingredients": [
+      { "quality": "flour", "minCondition": 0, "destroy": true },
+      { "quality": "uc_any_liquid", "isLiquid": true, "minCondition": 20, "destroy": false }
+    ]
+  }
+}

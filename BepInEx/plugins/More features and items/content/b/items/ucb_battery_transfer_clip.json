@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "ucb_battery_transfer_clip",
+  "owner": "b",
+  "name": { "zh-CN": "电池转存夹", "en": "Battery Transfer Clip" },
+  "desc": {
+    "zh-CN": "拿在主手，拖至物品栏中央使用。装入供电与接收电池后开始转存。右键拖出任意一节即可中止。",
+    "en": "Hold in the active hand and drag onto the inventory use area. Insert a donor and receiver, then start the transfer. Right-drag either cell out to stop."
+  },
+  "category": "utility",
+  "icon": "textures/ucb_battery_transfer_clip.png",
+  "sprite": { "pixelsPerUnit": 26, "scale": 1, "inventoryIconScale": 1 },
+  "weight": 0.5,
+  "value": 25,
+  "recognition": 10,
+  "condition": { "destroyAtZero": false, "combineable": false },
+  "use": { "onSelf": true, "withLMB": false, "onlyHoldInHands": false },
+  "behavior": { "type": "custom", "component": "UCContentPack.Behaviors.BatteryTransferClip" },
+  "loot": { "spawnFrequency": 1 }
+}
